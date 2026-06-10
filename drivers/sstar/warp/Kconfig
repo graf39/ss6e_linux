@@ -1,3 +1,0 @@
-config MS_WARP
-	tristate "Warp Driver"
-	help
